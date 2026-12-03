@@ -6,14 +6,13 @@ Preview page: `index.html` (served at `https://brand.mirasoftware.co.za` once Gi
 
 ## Use it
 
-Raw GitHub URLs work today:
+Raw GitHub URLs work for images (not for `brand.css`, which raw GitHub serves as plain text so browsers ignore it):
 
 ```html
-<link rel="stylesheet" href="https://raw.githubusercontent.com/mirasoftwares/brand-kit/main/brand.css">
 <img src="https://raw.githubusercontent.com/mirasoftwares/brand-kit/main/logo/mira-mark.svg" alt="Mira Software" width="32" height="32">
 ```
 
-With GitHub Pages on the custom domain (preferred, correct content types and caching):
+With GitHub Pages on the custom domain (preferred, works for everything):
 
 ```html
 <link rel="stylesheet" href="https://brand.mirasoftware.co.za/brand.css">
