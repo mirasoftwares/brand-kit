@@ -1,0 +1,26 @@
+/* Mira Software brand tokens. Use: <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mirasoftwares/brand-kit@main/brand.css"> */
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Hanken+Grotesk:wght@400..600&family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap");
+
+:root {
+  /* brand */
+  --mira-purple: #6B4FA0;
+  --mira-cyan: #5BB8D4;
+  --mira-cyan-light: #9FD8EA;
+
+  /* neutrals */
+  --mira-ink: #0B0C0E;
+  --mira-soft: #3B4046;
+  --mira-faint: #6B7078;
+  --mira-paper: #FFFFFF;
+  --mira-mist: #F5F5F2;
+  --mira-line: #E6E6E1;
+
+  /* type */
+  --mira-font-heading: "Sora", "Hanken Grotesk", system-ui, sans-serif;
+  --mira-font-body: "Hanken Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mira-font-wordmark: "Bricolage Grotesque", sans-serif;
+
+  /* logos */
+  --mira-logo-mark: url("https://cdn.jsdelivr.net/gh/mirasoftwares/brand-kit@main/logo/mira-mark.svg");
+  --mira-logo-mark-white: url("https://cdn.jsdelivr.net/gh/mirasoftwares/brand-kit@main/logo/mira-mark-white.svg");
+}

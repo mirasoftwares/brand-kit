@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mira Software brand kit</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo/mira-mark.svg">
+<link rel="stylesheet" href="brand.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--mira-font-body);color:var(--mira-ink);background:var(--mira-paper);line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:56px 20px 80px}
+h1,h2{font-family:var(--mira-font-heading);letter-spacing:-.03em;line-height:1.1}
+h1{font-size:2.4rem;display:flex;align-items:center;gap:14px}
+h1 img{width:48px;height:48px}
+h2{font-size:1.3rem;margin:56px 0 18px}
+p.lead{color:var(--mira-soft);margin-top:10px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.85rem;background:var(--mira-mist);padding:2px 6px;border-radius:6px;word-break:break-all}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px}
+.card{border:1px solid var(--mira-line);border-radius:16px;overflow:hidden}
+.card .sw{height:96px}
+.card .meta{padding:12px 14px;font-size:.9rem}
+.card .meta b{display:block}
+.logo{display:grid;place-items:center;height:180px;padding:24px}
+.logo img{max-height:100%;max-width:100%}
+.dark{background:var(--mira-ink)}
+.light{background:var(--mira-mist)}
+.font{border:1px solid var(--mira-line);border-radius:16px;padding:20px;margin-bottom:12px}
+.font .s{font-size:2rem;margin:6px 0}
+.font small{color:var(--mira-faint)}
+pre{background:var(--mira-mist);border-radius:12px;padding:16px;overflow-x:auto;font-size:.85rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1><img src="logo/mira-mark.svg" alt="">Mira Software brand kit</h1>
+  <p class="lead">Logos, colours and fonts. Link to these files from any project.</p>
+
+  <h2>Use it</h2>
+<pre>&lt;link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/mirasoftwares/brand-kit@main/brand.css"&gt;
+&lt;img src="https://cdn.jsdelivr.net/gh/mirasoftwares/brand-kit@main/logo/mira-mark.svg" alt="Mira Software"&gt;
+
+fetch("https://cdn.jsdelivr.net/gh/mirasoftwares/brand-kit@main/brand.json")</pre>
+
+  <h2>Logos</h2>
+  <div class="grid">
+    <div class="card"><div class="logo light"><img src="logo/mira-mark.svg" alt="Mark"></div><div class="meta"><b>Mark</b><code>logo/mira-mark.svg</code></div></div>
+    <div class="card"><div class="logo dark"><img src="logo/mira-mark-white.svg" alt="White mark"></div><div class="meta"><b>Mark, white</b><code>logo/mira-mark-white.svg</code></div></div>
+    <div class="card"><div class="logo light"><img src="logo/mira-logo-horizontal.png" alt="Horizontal logo"></div><div class="meta"><b>Horizontal</b><code>logo/mira-logo-horizontal.png</code></div></div>
+    <div class="card"><div class="logo dark"><img src="logo/mira-logo-horizontal-white.png" alt="Horizontal logo, white"></div><div class="meta"><b>Horizontal, white</b><code>logo/mira-logo-horizontal-white.png</code></div></div>
+  </div>
+  <p class="lead" style="margin-top:12px">PNG marks: <code>logo/mira-mark-{64,128,256,512,1024}.png</code> and <code>logo/mira-mark-white-{…}.png</code></p>
+
+  <h2>Colours</h2>
+  <div class="grid" id="colors"></div>
+
+  <h2>Fonts</h2>
+  <div class="font" style="font-family:var(--mira-font-heading)"><small>Headings · Sora 600/700 · <code>--mira-font-heading</code></small><div class="s" style="font-weight:700">Software that ships</div></div>
+  <div class="font" style="font-family:var(--mira-font-body)"><small>Body · Hanken Grotesk 400–600 · <code>--mira-font-body</code></small><div class="s" style="font-weight:400">Cloud-native software from Johannesburg.</div></div>
+  <div class="font" style="font-family:var(--mira-font-wordmark)"><small>Wordmark · Bricolage Grotesque 700 · <code>--mira-font-wordmark</code></small><div class="s" style="font-weight:700;letter-spacing:-.04em">Mira Software</div></div>
+</div>
+<script>
+fetch("brand.json").then(r=>r.json()).then(b=>{
+  const el=document.getElementById("colors");
+  for(const [k,v] of Object.entries(b.colors)){
+    const css="--mira-"+k.replace(/[A-Z]/g,m=>"-"+m.toLowerCase());
+    el.insertAdjacentHTML("beforeend",`<div class="card"><div class="sw" style="background:${v};border-bottom:1px solid var(--mira-line)"></div><div class="meta"><b>${k}</b><code>${v}</code> <code>${css}</code></div></div>`);
+  }
+});
+</script>
+</body>
+</html>

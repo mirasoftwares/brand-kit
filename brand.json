@@ -1,0 +1,30 @@
+{
+  "name": "Mira Software",
+  "version": "1.0.0",
+  "baseUrl": "https://cdn.jsdelivr.net/gh/mirasoftwares/brand-kit@main",
+  "colors": {
+    "purple": "#6B4FA0",
+    "cyan": "#5BB8D4",
+    "cyanLight": "#9FD8EA",
+    "ink": "#0B0C0E",
+    "soft": "#3B4046",
+    "faint": "#6B7078",
+    "paper": "#FFFFFF",
+    "mist": "#F5F5F2",
+    "line": "#E6E6E1"
+  },
+  "fonts": {
+    "heading": { "family": "Sora", "weights": [600, 700], "fallback": "system-ui, sans-serif" },
+    "body": { "family": "Hanken Grotesk", "weights": [400, 500, 600], "fallback": "system-ui, -apple-system, 'Segoe UI', sans-serif" },
+    "wordmark": { "family": "Bricolage Grotesque", "weights": [700], "fallback": "sans-serif" },
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=Hanken+Grotesk:wght@400..600&family=Bricolage+Grotesque:opsz,wght@12..96,700&display=swap"
+  },
+  "logos": {
+    "mark": "/logo/mira-mark.svg",
+    "markWhite": "/logo/mira-mark-white.svg",
+    "markPng": "/logo/mira-mark-512.png",
+    "markWhitePng": "/logo/mira-mark-white-512.png",
+    "horizontal": "/logo/mira-logo-horizontal.png",
+    "horizontalWhite": "/logo/mira-logo-horizontal-white.png"
+  }
+}
